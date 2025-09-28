@@ -408,10 +408,17 @@ npm start
 Open http://localhost:3000 and perform student CRUD operations. The backend runs on http://localhost:8080.
 
 ---
+## Project Snapshot
 
-If you want, I can also:
+<img width="1882" height="665" alt="image" src="https://github.com/user-attachments/assets/f8c4db2e-e257-4a3e-921a-56def7bfb4b6" />
+<img width="1878" height="773" alt="image" src="https://github.com/user-attachments/assets/0bc95de4-fb91-4368-9c09-ebf4a813a72f" />
+<img width="1877" height="817" alt="image" src="https://github.com/user-attachments/assets/43587fca-4578-479f-b269-a9d517693609" />
+<img width="1862" height="795" alt="image" src="https://github.com/user-attachments/assets/e9571b13-575b-4529-b066-c70ddfc0a307" />
+<img width="1872" height="770" alt="image" src="https://github.com/user-attachments/assets/18d8827c-bd09-4508-9fd9-dc5fa126e2d9" />
 
-- Add a `Dockerfile` for backend and frontend and a `docker-compose.yml` for local development.
-- Replace hard-coded API URLs in the frontend with environment variable support and add a small axios wrapper.
 
-If you'd like either of those, tell me which and I'll add them.
+
+
+
+
+
